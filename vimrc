@@ -1,0 +1,29 @@
+" options
+
+set number
+" set relativenumber
+colorscheme jellybeans
+set nocompatible
+filetype plugin indent on
+syntax on
+
+set expandtab
+set shiftwidth=4
+set softtabstop=4
+set tabstop=4
+set smartindent
+
+set backspace=indent,eol,start
+
+" key bindings
+"imap <C-e> <esc>A<right>
+" N/A for now, will do it later
+"need to map caps lock to esc in first place!!! 
+
+
+
+
+"plugins 
+
+
+
