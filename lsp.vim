@@ -1,11 +1,12 @@
 " Enable diagnostics highlighting
 let lspOpts = #{autoHighlightDiags: v:true}
 autocmd User LspSetup call LspOptionsSet(lspOpts)
+
 let lspServers = [
       \ #{
-      \   name: 'rust-analyzer',
-      \   filetype: ['rust'],
-      \   path: 'rust-analyzer',
+      \   name: 'clangd',
+      \   filetype: ['c', 'cpp', 'cxx'],
+      \   path: 'clangd',
       \   args: []
       \ }
       \ ]
