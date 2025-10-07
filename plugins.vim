@@ -14,5 +14,7 @@ endfunction
 
 call s:ensure('nanotech/jellybeans.vim.git')
 call s:ensure('ghifarit53/tokyonight-vim.git')
+call s:ensure('itchyny/lightline.vim')
 
-
+"lsp support
+call s:ensure('yegappan/lsp.git')
